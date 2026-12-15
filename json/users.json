@@ -1,0 +1,397 @@
+[
+  {
+    "userId": "00000000-0000-0000-0000-000000000000",
+    "username": "codewarrior67",
+    "passwordHash": "1180409264",
+    "email": "johndoe@email.sc.edu",
+    "dateOfBirth": "2004-05-15",
+    "status": "ACTIVE",
+    "createdAt": "2026-01-10",
+    "currentStreak": 5,
+    "longestStreak": 12,
+    "lastActivityDate": "2026-02-22",
+    "questionsPerDay": 3,
+    "currentProgress": 1,
+    "goalDate": "2026-12-31",
+    "isAdmin": false,
+    "userType": "CONTRIBUTOR",
+    "solutions": [
+      {
+        "content": "public class QuestionNode { private Question question;  private QuestionNode next;...",
+        "codeFile": "LinkedListSolution.java",
+        "imagePath": "assets/images/sol1_diagram.png",
+        "submittedAt": "2026-02-22",
+        "timeSpent": 25,
+        "upvotes": 10,
+        "downvotes": 1,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      }
+    ],
+    "bookmarkedQuestions": [
+      "348d33a6-43ea-48c1-aa3f-af5ef0be36da"
+    ],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "username": "ILOVECOMPSCI",
+    "passwordHash": "-343029944",
+    "email": "janedoe@email.sc.edu",
+    "dateOfBirth": "2005-05-15",
+    "status": "ACTIVE",
+    "createdAt": "2026-01-17",
+    "currentStreak": 3,
+    "longestStreak": 8,
+    "lastActivityDate": "2026-02-15",
+    "questionsPerDay": 2,
+    "currentProgress": 4,
+    "goalDate": "2026-12-31",
+    "isAdmin": false,
+    "userType": "PLAYER",
+    "solutions": [
+      {
+        "content": "Built a recursive function for fibonacci number ",
+        "codeFile": "Solution.java",
+        "imagePath": "assets/images/solution2.JPG",
+        "submittedAt": "2026-02-15",
+        "timeSpent": 45,
+        "upvotes": 5,
+        "downvotes": 0,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      }
+    ],
+    "bookmarkedQuestions": [
+      "1dd49303-5104-4822-bc66-229debb750b0"
+    ],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "00000000-0000-0000-0000-000000000003",
+    "username": "SullivanSparrow",
+    "passwordHash": "-720388180",
+    "email": "sullivan@email.sc.edu",
+    "dateOfBirth": "2003-06-15",
+    "status": "ACTIVE",
+    "createdAt": "2026-01-20",
+    "currentStreak": 2,
+    "longestStreak": 5,
+    "lastActivityDate": "2026-03-10",
+    "questionsPerDay": 2,
+    "currentProgress": 0,
+    "goalDate": "2026-12-31",
+    "isAdmin": false,
+    "userType": "CONTRIBUTOR",
+    "solutions": [],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "00000000-0000-0000-0000-000000000004",
+    "username": "JimmyBauer",
+    "passwordHash": "6752919",
+    "email": "jimmy@email.sc.edu",
+    "dateOfBirth": "2004-03-22",
+    "status": "ACTIVE",
+    "createdAt": "2026-01-05",
+    "currentStreak": 9,
+    "longestStreak": 9,
+    "lastActivityDate": "2026-03-24",
+    "questionsPerDay": 3,
+    "currentProgress": 7,
+    "goalDate": "2026-12-31",
+    "isAdmin": false,
+    "userType": "PLAYER",
+    "solutions": [],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {
+      "348d33a6-43ea-48c1-aa3f-af5ef0be36da": 4,
+      "bst-traverse-001": 2,
+      "1583679633": 1
+    }
+  },
+  {
+    "userId": "09721270-b19f-462a-9975-24bca5710843",
+    "username": "SallySparrow",
+    "passwordHash": "-994432116",
+    "email": "sally@email.sc.edu",
+    "dateOfBirth": "2003-08-20",
+    "status": "ACTIVE",
+    "createdAt": "2026-03-24",
+    "currentStreak": 0,
+    "longestStreak": 0,
+    "lastActivityDate": "2026-03-24",
+    "questionsPerDay": 1,
+    "currentProgress": 0,
+    "goalDate": "2027-03-24",
+    "isAdmin": false,
+    "userType": "CONTRIBUTOR",
+    "solutions": [
+      {
+        "content": "Brute Force Approach: Try every possible subarray and compute its sum.\nTime Complexity: O(n^2)\nUse two nested loops — outer loop picks the start index, inner loop extends the subarray and tracks the running sum. Update maxLength when sum equals k.",
+        "codeFile": "LongestSubarrayBruteForce.java",
+        "submittedAt": "2026-03-24",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      },
+      {
+        "content": "HashMap (Prefix Sum) Approach: Keep track of each prefix sum in a HashMap.\nIf currentPrefixSum - previousPrefixSum \u003d k, then previousPrefixSum \u003d currentPrefixSum - k.\nWhile iterating:\n  - Keep track of prefix sum\n  - Store the first occurrence of each prefix sum in a HashMap\n  - If (prefixSum - k) exists in the map, we found a valid subarray\nWhy store the first occurrence? Because we want the longest subarray.\nTime Complexity: O(n)",
+        "codeFile": "LongestSubarrayHashMap.java",
+        "submittedAt": "2026-03-24",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      }
+    ],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "18180af5-079e-4f45-87cb-d325f5cc9afb",
+    "username": "haydengregoire",
+    "passwordHash": "1216985755",
+    "email": "hayden@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-15",
+    "currentStreak": 0,
+    "longestStreak": 0,
+    "lastActivityDate": "2026-04-15",
+    "questionsPerDay": 1,
+    "currentProgress": 0,
+    "goalDate": "2027-04-15",
+    "isAdmin": true,
+    "userType": "ADMIN",
+    "solutions": [],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "10000000-0000-0000-0000-000000000000",
+    "username": "player",
+    "passwordHash": "1216985755",
+    "email": "player@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "SUSPENDED",
+    "createdAt": "2026-04-21",
+    "currentStreak": 0,
+    "longestStreak": 0,
+    "lastActivityDate": "2026-04-21",
+    "questionsPerDay": 3,
+    "currentProgress": 0,
+    "goalDate": "2026-12-31",
+    "isAdmin": false,
+    "userType": "PLAYER",
+    "solutions": [],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {},
+    "contributorApplicationStatement": "because i want to",
+    "contributorApplicationFilePath": null
+  },
+  {
+    "userId": "c3ff6740-99be-4c7d-ab46-b44b2fc2c682",
+    "username": "DawsonPrewett",
+    "passwordHash": "1216985755",
+    "email": "dawson@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-21",
+    "currentStreak": 0,
+    "longestStreak": 0,
+    "lastActivityDate": "2026-04-21",
+    "questionsPerDay": 1,
+    "currentProgress": 0,
+    "goalDate": "2027-04-21",
+    "isAdmin": false,
+    "userType": "CONTRIBUTOR",
+    "solutions": [],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "20000000-0000-0000-0000-000000000000",
+    "username": "contributor",
+    "passwordHash": "1216985755",
+    "email": "contributor@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-21",
+    "currentStreak": 0,
+    "longestStreak": 0,
+    "lastActivityDate": "2026-04-21",
+    "questionsPerDay": 3,
+    "currentProgress": 0,
+    "goalDate": "2026-12-31",
+    "isAdmin": false,
+    "userType": "CONTRIBUTOR",
+    "solutions": [],
+    "bookmarkedQuestions": [],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "30000000-0000-0000-0000-000000000000",
+    "username": "admin",
+    "passwordHash": "1216985755",
+    "email": "admin@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-21",
+    "currentStreak": 0,
+    "longestStreak": 0,
+    "lastActivityDate": "2026-04-21",
+    "questionsPerDay": 3,
+    "currentProgress": 0,
+    "goalDate": "2026-12-31",
+    "isAdmin": true,
+    "userType": "ADMIN",
+    "solutions": [],
+    "bookmarkedQuestions": [
+      "bst-insert-001"
+    ],
+    "attemptedQuestions": {}
+  },
+  {
+    "userId": "70c77e86-386b-4c3b-827f-47b9d0d74f0f",
+    "username": "toonpz63",
+    "passwordHash": "1216985755",
+    "email": "toon@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-26",
+    "currentStreak": 1,
+    "longestStreak": 1,
+    "lastActivityDate": "2026-04-26",
+    "questionsPerDay": 1,
+    "currentProgress": 2,
+    "goalDate": "2027-04-26",
+    "isAdmin": false,
+    "userType": "PLAYER",
+    "solutions": [
+      {
+        "content": "yo",
+        "submittedAt": "2026-04-26",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      },
+      {
+        "content": "yo2",
+        "submittedAt": "2026-04-26",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      },
+      {
+        "content": "yo take 3",
+        "submittedAt": "2026-04-26",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      },
+      {
+        "content": "yo t 4",
+        "submittedAt": "2026-04-26",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 1,
+        "author": {
+          "userId": "unknown",
+          "username": "unknown"
+        },
+        "comments": []
+      }
+    ],
+    "bookmarkedQuestions": [
+      "1583679633"
+    ],
+    "attemptedQuestions": {
+      "bst-insert-001": 2
+    },
+    "contributorApplicationStatement": "yo",
+    "contributorApplicationFilePath": null
+  },
+  {
+    "userId": "5abc61b0-87e6-4f65-8ab3-6183e17f9930",
+    "username": "jordan",
+    "passwordHash": "1216985755",
+    "email": "jordan@demo.com",
+    "dateOfBirth": "2000-01-01",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-26",
+    "currentStreak": 1,
+    "longestStreak": 1,
+    "lastActivityDate": "2026-04-26",
+    "questionsPerDay": 1,
+    "currentProgress": 2,
+    "goalDate": "2027-04-26",
+    "isAdmin": false,
+    "userType": "CONTRIBUTOR",
+    "solutions": [
+      {
+        "content": "solution",
+        "submittedAt": "2026-04-26",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "5abc61b0-87e6-4f65-8ab3-6183e17f9930",
+          "username": "jordan"
+        },
+        "comments": []
+      },
+      {
+        "content": "sol",
+        "submittedAt": "2026-04-26",
+        "timeSpent": 0,
+        "upvotes": 0,
+        "downvotes": 0,
+        "author": {
+          "userId": "5abc61b0-87e6-4f65-8ab3-6183e17f9930",
+          "username": "jordan"
+        },
+        "comments": []
+      }
+    ],
+    "bookmarkedQuestions": [
+      "bst-insert-001",
+      "1583679633"
+    ],
+    "attemptedQuestions": {
+      "1583679633": 1,
+      "bst-insert-001": 1
+    }
+  }
+]

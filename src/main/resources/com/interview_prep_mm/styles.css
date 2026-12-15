@@ -1,0 +1,1428 @@
+/* METHOD MEN — styles.css 
+* @author Hayden Gregoire
+*/
+
+/* ROOT / PAGE BACKGROUNDS */
+
+.auth-root {
+    -fx-background-color: #0d1117;
+}
+
+/* LEFT BRAND PANEL */
+
+.brand-panel {
+    -fx-background-color: #0d1b2e;
+    -fx-alignment: CENTER;
+}
+
+.brand-title {
+    -fx-text-fill: #00d4aa;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-letter-spacing: 3px;
+}
+
+.brand-subtitle {
+    -fx-text-fill: #6b7a8d;
+    -fx-font-size: 11px;
+    -fx-font-family: "Arial";
+    -fx-letter-spacing: 2px;
+}
+
+/* RIGHT FORM PANEL */
+
+.form-panel {
+    -fx-background-color: #0d1117;
+    -fx-alignment: CENTER;
+}
+
+/* LOGIN / SIGNUP CARD */
+
+.login-card {
+    -fx-background-color: #161b22;
+    -fx-background-radius: 12;
+    -fx-padding: 36 32 36 32;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0, 0, 4);
+    -fx-min-width: 360px;
+    -fx-max-width: 360px;
+}
+
+/* FORM TITLES */
+
+.form-title {
+    -fx-text-fill: #e6edf3;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+}
+
+.form-subtitle {
+    -fx-text-fill: #6b7a8d;
+    -fx-font-size: 13px;
+    -fx-font-family: "Arial";
+}
+
+/*  FIELD LABELS */
+
+.field-label {
+    -fx-text-fill: #c9d1d9;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+}
+
+/* TEXT FIELDS & PASSWORD FIELDS */
+
+.text-field,
+.password-field,
+.date-picker .text-field {
+    -fx-background-color: #0d1117;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #e6edf3;
+    -fx-prompt-text-fill: #484f58;
+    -fx-font-size: 13px;
+    -fx-padding: 10 12;
+    -fx-pref-height: 40px;
+}
+
+.text-field:focused,
+.password-field:focused,
+.date-picker:focused .text-field {
+    -fx-border-color: #00d4aa;
+    -fx-background-color: #0d1117;
+}
+
+/* DATE PICKER */
+
+.date-picker {
+    -fx-background-color: #0d1117;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-pref-height: 40px;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: #6b7a8d;
+}
+
+/* PRIMARY BUTTON */
+
+.primary-button {
+    -fx-background-color: #00d4aa;
+    -fx-text-fill: #0d1117;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-background-radius: 8;
+    -fx-padding: 12 20;
+    -fx-cursor: hand;
+    -fx-pref-height: 44px;
+}
+
+.primary-button:hover {
+    -fx-background-color: #00b894;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #009975;
+}
+
+/* HYPERLINKS */
+
+.link-text {
+    -fx-text-fill: #00d4aa;
+    -fx-font-size: 13px;
+    -fx-border-color: transparent;
+    -fx-underline: false;
+    -fx-cursor: hand;
+}
+
+.link-text:hover {
+    -fx-text-fill: #00b894;
+    -fx-underline: true;
+}
+
+/* SMALL HELPER TEXT */
+
+.small-text {
+    -fx-text-fill: #6b7a8d;
+    -fx-font-size: 13px;
+}
+
+/* ERROR LABEL */
+
+.error-label {
+    -fx-text-fill: #f85149;
+    -fx-font-size: 12px;
+}
+
+/* DASHBOARD ROOT */
+
+.dashboard-root {
+    -fx-background-color: #0d1117;
+}
+
+/* GENERIC LABEL FALLBACK */
+
+.label {
+    -fx-text-fill: #e6edf3;
+    -fx-font-size: 13px;
+    -fx-font-family: "Arial";
+}
+
+/* GENERIC BUTTON FALLBACK */
+
+.button {
+    -fx-background-color: #21262d;
+    -fx-text-fill: #c9d1d9;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 6;
+}
+
+.button:hover {
+    -fx-background-color: #30363d;
+    -fx-border-color: #6b7a8d;
+}
+
+/* DASHBOARD LAYOUT */
+
+.dashboard-root {
+    -fx-background-color: linear-gradient(to bottom, #0d1220, #0a0f1a);
+}
+
+.dashboard-nav {
+    -fx-background-color: #141b2d;
+    -fx-border-color: transparent transparent #1f2a40 transparent;
+}
+
+.dashboard-nav-user {
+    -fx-text-fill: #e6edf3;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8b97aa;
+    -fx-border-color: transparent;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 12;
+}
+
+.dashboard-nav-button:hover {
+    -fx-text-fill: #c9d1d9;
+}
+
+.dashboard-nav-button-active {
+    -fx-text-fill: #00d4aa;
+    -fx-border-color: transparent transparent #00d4aa transparent;
+}
+
+.dashboard-search {
+    -fx-pref-width: 220px;
+    -fx-background-color: #0f1729;
+    -fx-text-fill: #e6edf3;
+    -fx-prompt-text-fill: #6b7a8d;
+    -fx-border-color: #263047;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.dashboard-secondary-button {
+    -fx-background-color: #1f2a40;
+    -fx-text-fill: #c9d1d9;
+    -fx-border-color: #2c3a56;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 9 14;
+}
+
+.dashboard-secondary-button:hover {
+    -fx-background-color: #2a3752;
+}
+
+.dashboard-scroll {
+    -fx-background: #0d1117;
+    -fx-background-color: transparent;
+}
+
+.dashboard-scroll > .viewport {
+    -fx-background-color: #0d1117;
+}
+
+.dashboard-scroll .scroll-bar:vertical {
+    -fx-pref-width: 12;
+}
+
+.dashboard-scroll .scroll-bar:horizontal {
+    -fx-pref-height: 12;
+}
+
+.dashboard-scroll .scroll-bar:vertical,
+.dashboard-scroll .scroll-bar:horizontal {
+    -fx-background-color: #141b2d;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.dashboard-scroll .scroll-bar .track {
+    -fx-background-color: #0f1729;
+    -fx-background-radius: 4;
+    -fx-border-color: #1f2a40;
+    -fx-border-radius: 4;
+}
+
+.dashboard-scroll .scroll-bar .thumb {
+    -fx-background-color: #2c3a56;
+    -fx-background-insets: 2;
+    -fx-background-radius: 4;
+}
+
+.dashboard-scroll .scroll-bar .thumb:hover,
+.dashboard-scroll .scroll-bar .thumb:pressed {
+    -fx-background-color: #3d4f6b;
+}
+
+.dashboard-scroll .scroll-bar .increment-button,
+.dashboard-scroll .scroll-bar .decrement-button {
+    -fx-background-color: #1a2338;
+    -fx-border-color: #1f2a40;
+    -fx-background-radius: 0;
+    -fx-padding: 0 0 0 0;
+    -fx-min-width: 12px;
+    -fx-min-height: 12px;
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+}
+
+.dashboard-scroll .scroll-bar .increment-button:hover,
+.dashboard-scroll .scroll-bar .decrement-button:hover {
+    -fx-background-color: #2a3752;
+}
+
+.dashboard-scroll .scroll-bar .increment-arrow,
+.dashboard-scroll .scroll-bar .decrement-arrow {
+    -fx-background-color: #7d8da6;
+}
+
+.dashboard-scroll .corner {
+    -fx-background-color: #141b2d;
+}
+
+.dashboard-greeting-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f0f6fc;
+}
+
+.dashboard-greeting-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7d8da6;
+}
+
+.dashboard-card {
+    -fx-background-color: #161f34;
+    -fx-background-radius: 14;
+    -fx-border-color: #273249;
+    -fx-border-radius: 14;
+    -fx-padding: 16;
+}
+
+.dashboard-challenge-card {
+    -fx-min-height: 190px;
+}
+
+.dashboard-card-title {
+    -fx-text-fill: #98a6bc;
+    -fx-font-size: 13px;
+}
+
+.dashboard-card-value {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-card-tag {
+    -fx-text-fill: #00d4aa;
+    -fx-background-color: #183f3a;
+    -fx-background-radius: 8;
+    -fx-padding: 4 8;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-pill {
+    -fx-background-color: #202d48;
+    -fx-text-fill: #9eb0cb;
+    -fx-background-radius: 8;
+    -fx-padding: 4 8;
+}
+
+.dashboard-link-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #00d4aa;
+    -fx-border-color: transparent;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-list-button {
+    -fx-background-color: #202b45;
+    -fx-text-fill: #dce4ee;
+    -fx-border-color: #2f3a55;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-alignment: CENTER_LEFT;
+    -fx-wrap-text: true;
+    -fx-text-overrun: clip;
+    -fx-text-alignment: left;
+    -fx-padding: 10 12;
+    -fx-min-height: 44;
+}
+
+.dashboard-list-button:hover {
+    -fx-background-color: #2a3752;
+}
+
+.dashboard-table-header {
+    -fx-text-fill: #7d8da6;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-table-row {
+    -fx-text-fill: #d5deeb;
+    -fx-font-size: 12px;
+}
+
+.dashboard-feedback {
+    -fx-text-fill: #00d4aa;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.admin-contributor-app-row {
+    -fx-background-color: #121b2d;
+    -fx-border-color: #25314a;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 12 14;
+}
+
+.admin-contributor-app-title {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.admin-contributor-app-text {
+    -fx-text-fill: #c9d1d9;
+    -fx-font-size: 12px;
+}
+
+.admin-contributor-app-file {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 11px;
+}
+
+.admin-contributor-action {
+    -fx-min-width: 88px;
+}
+
+/* ─── PROFILE PAGE  ─ */
+
+/* Top nav — brand stack next to Method Men */
+.profile-nav-brand-title {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.profile-nav-brand-sub {
+    -fx-text-fill: #7d8da6;
+    -fx-font-size: 12px;
+}
+
+/* Two-column shell: fixed sidebar + scrollable main */
+.profile-sidebar {
+    -fx-background-color: #0d121c;
+    -fx-border-color: transparent #1e2a3d transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.profile-sidebar-avatar {
+    -fx-min-width: 52px;
+    -fx-min-height: 52px;
+    -fx-max-width: 52px;
+    -fx-max-height: 52px;
+    -fx-font-size: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 6, 0.15, 0, 1);
+}
+
+.profile-sidebar-name {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.profile-sidebar-meta {
+    -fx-text-fill: #6b7a8d;
+    -fx-font-size: 11px;
+}
+
+.profile-sidebar-sep {
+    -fx-padding: 4 0;
+}
+
+/* Role line in sidebar: plain teal text, no pill */
+.profile-sidebar-role.profile-badge-player,
+.profile-sidebar-role.profile-badge-contributor,
+.profile-sidebar-role.profile-badge-admin {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+    -fx-text-fill: #00d4aa;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.profile-sidebar-item {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a8b4c8;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 12 10 14;
+    -fx-border-color: transparent transparent transparent transparent;
+    -fx-border-width: 0 0 0 3;
+    -fx-cursor: hand;
+}
+
+.profile-sidebar-item:hover {
+    -fx-text-fill: #e6edf3;
+    -fx-background-color: rgba(255, 255, 255, 0.04);
+    -fx-background-radius: 8;
+}
+
+.profile-sidebar-item-active {
+    -fx-text-fill: #e6edf3;
+    -fx-background-color: rgba(0, 212, 170, 0.12);
+    -fx-background-radius: 8;
+    -fx-border-color: transparent transparent transparent #00d4aa;
+}
+
+.profile-sidebar-item-warn {
+    -fx-text-fill: #f0883e;
+}
+
+.profile-sidebar-item-warn:hover {
+    -fx-text-fill: #ffa657;
+    -fx-background-color: rgba(240, 136, 62, 0.08);
+}
+
+.profile-sidebar-item-danger {
+    -fx-text-fill: #f85149;
+}
+
+.profile-sidebar-item-danger:hover {
+    -fx-text-fill: #ff7b72;
+    -fx-background-color: rgba(248, 81, 73, 0.08);
+}
+
+.profile-main-column {
+    -fx-background-color: #0f141d;
+}
+
+.profile-section-subtitle {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 13px;
+}
+
+.profile-section-sep {
+    -fx-padding: 0;
+}
+
+.profile-form-label {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.profile-form-hint {
+    -fx-text-fill: #5c6570;
+    -fx-font-size: 11px;
+}
+
+.profile-goal-field-wide {
+    -fx-pref-width: 72px;
+    -fx-max-width: 96px;
+}
+
+.profile-progress-text {
+    -fx-text-fill: #dce4ee;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.profile-progress-bar {
+    -fx-accent: #00d4aa;
+    -fx-control-inner-background: #1a2436;
+}
+
+.profile-progress-bar > .bar {
+    -fx-background-color: #00d4aa;
+    -fx-background-insets: 0;
+    -fx-background-radius: 4;
+}
+
+.profile-progress-bar > .track {
+    -fx-background-color: #1a2436;
+    -fx-background-radius: 4;
+}
+
+.profile-account-strip {
+    -fx-background-color: #121a28;
+}
+
+.profile-page-root {
+    -fx-background-color: transparent;
+}
+
+/* Cards on profile  */
+.profile-page-root .dashboard-card {
+    -fx-background-color: #151d2e;
+    -fx-border-color: #243044;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 20 22;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.28), 14, 0.15, 0, 2);
+}
+
+.profile-page-root .dashboard-card-title {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 13px;
+}
+
+.profile-hero-card {
+    -fx-background-color: linear-gradient(to right, #162033, #1c2d4a);
+    -fx-background-radius: 16;
+    -fx-border-color: #273249;
+    -fx-border-radius: 16;
+    -fx-padding: 28 32;
+}
+
+.profile-page-root .profile-hero-card {
+    -fx-background-color: linear-gradient(135deg, #121826 0%, #1a2334 45%, #162238 100%);
+    -fx-border-color: #2a3d5c;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 18, 0.12, 0, 3);
+}
+
+/* Avatar circle — initials badge */
+.profile-avatar {
+    -fx-background-color: linear-gradient(to bottom right, #00d4aa, #0097a7);
+    -fx-background-radius: 50;
+    -fx-text-fill: #0d1117;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-min-width: 88px;
+    -fx-min-height: 88px;
+    -fx-max-width: 88px;
+    -fx-max-height: 88px;
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(0, 212, 170, 0.25), 12, 0.2, 0, 2);
+}
+
+.profile-page-root .profile-avatar {
+    -fx-background-color: linear-gradient(to bottom right, #1e3a4a, #0f1729);
+    -fx-text-fill: #00d4aa;
+    -fx-border-color: rgba(0, 212, 170, 0.45);
+    -fx-border-width: 2;
+    -fx-border-radius: 50;
+    -fx-background-radius: 50;
+}
+
+.profile-username {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+}
+
+.profile-page-root .profile-username {
+    -fx-font-size: 26px;
+    -fx-letter-spacing: 0.5px;
+}
+
+.profile-email {
+    -fx-text-fill: #7d8da6;
+    -fx-font-size: 14px;
+}
+
+.profile-meta-text {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 13px;
+}
+
+/* Account type badges */
+.profile-badge-player {
+    -fx-background-color: #1a3a52;
+    -fx-text-fill: #4da6d9;
+    -fx-background-radius: 6;
+    -fx-padding: 3 10;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.profile-badge-contributor {
+    -fx-background-color: #1e3a1a;
+    -fx-text-fill: #6dcc4d;
+    -fx-background-radius: 6;
+    -fx-padding: 3 10;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+
+.profile-badge-admin {
+    -fx-background-color: rgba(0, 212, 170, 0.14);
+    -fx-text-fill: #00d4aa;
+    -fx-border-color: rgba(0, 212, 170, 0.4);
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 4 12;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Stat cards */
+.profile-stat-card {
+    -fx-min-height: 120px;
+}
+
+.profile-page-root .profile-stat-card {
+    -fx-min-height: 112px;
+    -fx-background-color: #141c2c;
+    -fx-border-color: #2a3548;
+}
+
+.profile-stat-label {
+    -fx-text-fill: #6b7a8d;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+}
+
+.profile-page-root .profile-stat-label {
+    -fx-text-fill: #7d8da6;
+    -fx-letter-spacing: 0.8px;
+}
+
+.profile-stat-value {
+    -fx-text-fill: #00d4aa;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+}
+
+.profile-page-root .profile-stat-value {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 32px;
+}
+
+.profile-stat-unit {
+    -fx-text-fill: #6b7a8d;
+    -fx-font-size: 12px;
+}
+
+.profile-page-root .profile-stat-unit {
+    -fx-text-fill: #8b97aa;
+}
+
+/* Section headers inside cards */
+.profile-section-title {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+}
+
+.profile-page-root .profile-section-title {
+    -fx-font-size: 18px;
+    -fx-padding: 0 0 10 0;
+    -fx-border-color: transparent transparent #2c3d5c transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Daily goal + account fields on profile */
+.profile-goal-field {
+    -fx-pref-width: 72px;
+    -fx-max-width: 72px;
+}
+
+.profile-page-root .text-field,
+.profile-page-root .password-field,
+.profile-page-root .dashboard-search {
+    -fx-background-color: #0f1624;
+    -fx-border-color: #2c3a52;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #e6edf3;
+    -fx-prompt-text-fill: #5c6570;
+}
+
+.profile-page-root .text-field:focused,
+.profile-page-root .password-field:focused,
+.profile-page-root .dashboard-search:focused {
+    -fx-border-color: #00d4aa;
+    -fx-background-color: #0c121c;
+}
+
+.profile-page-root .primary-button {
+    -fx-effect: dropshadow(gaussian, rgba(0, 212, 170, 0.25), 10, 0.2, 0, 1);
+}
+
+.profile-page-root .dashboard-secondary-button {
+    -fx-background-color: #1c2638;
+    -fx-border-color: #2f3f5c;
+}
+
+/* Nested list rows (bookmarks / attempted / my questions) */
+.profile-page-root .profile-question-list-row {
+    -fx-background-color: #121a28;
+    -fx-border-color: #243044;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 12 14;
+    -fx-effect: none;
+    -fx-spacing: 8;
+}
+
+.profile-page-root .profile-question-row-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 14px;
+}
+
+.profile-page-root .profile-question-row-meta {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 12px;
+}
+
+/* Account details rows */
+.profile-detail-key {
+    -fx-text-fill: #8b97aa;
+    -fx-font-size: 13px;
+}
+
+.profile-detail-val {
+    -fx-text-fill: #dce4ee;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.profile-status-active {
+    -fx-text-fill: #00d4aa;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Profile — role-specific actions  */
+.profile-become-contributor-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f0883e;
+    -fx-border-color: transparent;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 0 0 0;
+    -fx-cursor: hand;
+    -fx-underline: true;
+}
+
+.profile-become-contributor-button:hover {
+    -fx-text-fill: #ffa657;
+}
+
+/* Profile — activity tabs (Bookmarks / Attempted / My Questions) */
+.profile-tab-bar {
+    -fx-padding: 4 0 0 0;
+    -fx-border-color: transparent transparent #2c3d5c transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.profile-tab-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8b97aa;
+    -fx-border-color: transparent transparent transparent transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16 12 16;
+    -fx-cursor: hand;
+}
+
+.profile-tab-button:hover {
+    -fx-text-fill: #dce4ee;
+}
+
+.profile-tab-button-active {
+    -fx-text-fill: #00d4aa;
+    -fx-border-color: transparent transparent #00d4aa transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.account-setting-row {
+    -fx-background-color: #121a28;
+    -fx-border-color: #243044;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 10 14;
+}
+
+.account-setting-toggle {
+    -fx-text-fill: #dce4ee;
+    -fx-font-size: 12px;
+}
+
+.account-setting-toggle:selected {
+    -fx-text-fill: #00d4aa;
+}
+
+.profile-page-root .profile-tab-button-active {
+    -fx-text-fill: #00d4aa;
+}
+
+/* ─── ADMIN PANEL VISUAL REFRESH ─── */
+
+.admin-page-root {
+    -fx-background-color: linear-gradient(to bottom, #0b0f1c, #090d17);
+    -fx-background: #0b0f1c;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.admin-page-root .dashboard-nav {
+    -fx-background-color: #121a30;
+    -fx-border-color: transparent transparent #1f2c49 transparent;
+}
+
+.admin-page-root .dashboard-nav-user {
+    -fx-font-size: 20px;
+}
+
+.admin-page-root .dashboard-nav-button-active {
+    -fx-text-fill: #2de4c8;
+    -fx-border-color: transparent transparent #2de4c8 transparent;
+}
+
+.admin-nav-search {
+    -fx-pref-width: 260px;
+    -fx-background-color: #121931;
+    -fx-border-color: #273354;
+}
+
+.admin-ghost-button {
+    -fx-background-color: #1b2641;
+    -fx-border-color: #33436d;
+}
+
+.admin-shell {
+    -fx-alignment: TOP_LEFT;
+    -fx-padding: 0;
+    -fx-background-color: #0d1117;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-effect: null;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.admin-sidebar {
+    -fx-background-color: #121a2f;
+    -fx-border-color: #1f2c49;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 14;
+    -fx-min-width: 152px;
+    -fx-max-width: 152px;
+}
+
+.admin-sidebar-back {
+    -fx-font-size: 18px;
+    -fx-text-fill: #a8b4cb;
+    -fx-padding: 0 0 4 0;
+}
+
+.admin-sidebar-item {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #8ea0bf;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 10;
+}
+
+.admin-sidebar-item:hover {
+    -fx-text-fill: #dbe7ff;
+    -fx-background-color: rgba(255,255,255,0.05);
+    -fx-background-radius: 8;
+}
+
+.admin-sidebar-item-active {
+    -fx-text-fill: #dbe7ff;
+    -fx-background-color: rgba(45,228,200,0.12);
+    -fx-border-color: transparent transparent transparent #2de4c8;
+    -fx-border-width: 0 0 0 3;
+    -fx-background-radius: 8;
+}
+
+.admin-main {
+    -fx-padding: 2 0 0 0;
+    -fx-background-color: #0d1117;
+}
+
+.admin-title {
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f7f9ff;
+}
+
+.admin-badge {
+    -fx-background-color: rgba(255, 198, 82, 0.17);
+    -fx-text-fill: #ffcf66;
+    -fx-border-color: rgba(255, 198, 82, 0.45);
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 3 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.admin-stat-card {
+    -fx-background-color: linear-gradient(to bottom, #1a2440, #171f36);
+    -fx-border-color: #2b3a62;
+    -fx-padding: 18 18 16 18;
+}
+
+.admin-page-root .dashboard-card-value {
+    -fx-font-size: 32px;
+    -fx-text-fill: #f5f8ff;
+}
+
+.admin-users-card {
+    -fx-min-height: 420px;
+    -fx-padding: 18;
+}
+
+.admin-right-rail {
+    -fx-min-width: 392px;
+    -fx-max-width: 392px;
+}
+
+.admin-rail-card {
+    -fx-background-color: #171f36;
+    -fx-border-color: #2a385e;
+}
+
+.admin-user-row {
+    -fx-padding: 9 12;
+    -fx-background-color: rgba(255,255,255,0.01);
+    -fx-border-color: transparent transparent #223151 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.admin-avatar {
+    -fx-min-width: 30px;
+    -fx-min-height: 30px;
+    -fx-max-width: 30px;
+    -fx-max-height: 30px;
+    -fx-alignment: CENTER;
+    -fx-background-radius: 14;
+    -fx-background-color: linear-gradient(to bottom right, #7c5cff, #39c9ff);
+    -fx-font-weight: bold;
+    -fx-text-fill: #f3f7ff;
+    -fx-font-size: 11px;
+}
+
+.admin-row-username {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ecf3ff;
+}
+
+.admin-row-email {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8798b8;
+}
+
+.admin-pill {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 3 8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.admin-pill-player {
+    -fx-background-color: rgba(70, 214, 197, 0.18);
+    -fx-text-fill: #46f0d2;
+}
+
+.admin-pill-contributor {
+    -fx-background-color: rgba(137, 109, 255, 0.2);
+    -fx-text-fill: #b79fff;
+}
+
+.admin-pill-admin {
+    -fx-background-color: rgba(255, 198, 82, 0.2);
+    -fx-text-fill: #ffd06f;
+}
+
+.admin-status-active {
+    -fx-background-color: rgba(48, 214, 138, 0.2);
+    -fx-text-fill: #53ef9d;
+}
+
+.admin-status-suspended {
+    -fx-background-color: rgba(255, 198, 82, 0.2);
+    -fx-text-fill: #ffcf66;
+}
+
+.admin-status-banned {
+    -fx-background-color: rgba(255, 91, 125, 0.2);
+    -fx-text-fill: #ff7f9f;
+}
+
+.admin-action-button {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 10;
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+}
+
+.admin-action-positive {
+    -fx-background-color: #1b6f62;
+    -fx-border-color: #2de4c8;
+    -fx-text-fill: #cffff6;
+}
+
+.admin-action-positive:hover {
+    -fx-background-color: #238373;
+}
+
+.admin-action-negative {
+    -fx-background-color: #5a2342;
+    -fx-border-color: #e46898;
+    -fx-text-fill: #ffd8e6;
+}
+
+.admin-action-negative:hover {
+    -fx-background-color: #6e2b51;
+}
+
+.admin-action-neutral {
+    -fx-background-color: #263659;
+    -fx-border-color: #3f5687;
+    -fx-text-fill: #d8e3ff;
+}
+
+.admin-action-neutral:hover {
+    -fx-background-color: #2f4168;
+}
+
+.admin-rail-item {
+    -fx-padding: 10 12;
+    -fx-background-color: #1a2340;
+    -fx-border-color: #2a395e;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.admin-rail-tag {
+    -fx-background-color: rgba(255, 198, 82, 0.22);
+    -fx-text-fill: #ffcf66;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 8;
+    -fx-background-radius: 7;
+}
+
+.admin-rail-title {
+    -fx-text-fill: #eaf0ff;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.admin-rail-sub {
+    -fx-text-fill: #8ea0bf;
+    -fx-font-size: 12px;
+}
+
+.admin-page-root:focused,
+.admin-page-root *:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* Admin uses shared dashboard scroll styles; only remove outline */
+.admin-page-root .dashboard-scroll,
+.admin-page-root .dashboard-scroll:focused,
+.admin-page-root .dashboard-scroll > .viewport,
+.admin-page-root .dashboard-scroll > .corner {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-border-insets: 0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ─── QUESTIONS PAGE REFRESH ─── */
+
+.questions-page-root {
+    -fx-background-color: linear-gradient(to bottom, #0d1220, #0a0f1a);
+}
+
+.questions-page-title {
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f0f6fc;
+}
+
+.questions-filters-card {
+    -fx-padding: 10 12;
+    -fx-background-color: #171f36;
+    -fx-border-color: #2a3654;
+}
+
+.questions-filter-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8b97aa;
+}
+
+.questions-filter-select {
+    -fx-background-color: #222b44;
+    -fx-border-color: #313f63;
+    -fx-text-fill: #dbe5f7;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 7 10;
+}
+
+.questions-filter-select.combo-box {
+    -fx-background-color: #222b44;
+    -fx-border-color: #313f63;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 0;
+}
+
+.questions-filter-select.combo-box > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dbe5f7;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 7 10;
+}
+
+.questions-filter-select.combo-box > .arrow-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.questions-filter-select.combo-box > .arrow-button > .arrow {
+    -fx-background-color: #8ea0bf;
+}
+
+.questions-chip {
+    -fx-background-radius: 14;
+    -fx-padding: 4 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.questions-chip-teal {
+    -fx-background-color: rgba(38, 216, 183, 0.2);
+    -fx-text-fill: #2de4c8;
+}
+
+.questions-chip-blue {
+    -fx-background-color: rgba(92, 128, 255, 0.2);
+    -fx-text-fill: #9ab0ff;
+}
+
+.questions-chip-green {
+    -fx-background-color: rgba(86, 210, 142, 0.2);
+    -fx-text-fill: #78e7ad;
+}
+
+.questions-clear-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #f85149;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.questions-clear-button:hover {
+    -fx-text-fill: #ff7b72;
+}
+
+.questions-search-field {
+    -fx-pref-width: 240px;
+}
+
+.question-row-wrapper {
+    -fx-background-color: transparent;
+}
+
+.question-list-row {
+    -fx-background-color: #1b2140;
+    -fx-border-color: #2a365a;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 12;
+}
+
+.question-list-row:hover {
+    -fx-background-color: #212949;
+}
+
+.question-score-rail {
+    -fx-min-width: 36px;
+    -fx-max-width: 36px;
+    -fx-padding: 8 0;
+    -fx-border-width: 0 0 0 3;
+}
+
+.question-rail-easy {
+    -fx-border-color: #2de4c8;
+}
+
+.question-rail-medium {
+    -fx-border-color: #f7b731;
+}
+
+.question-rail-hard {
+    -fx-border-color: #f85149;
+}
+
+.question-score-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2de4c8;
+}
+
+.question-score-caret {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6f7f99;
+}
+
+.question-card-title {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.question-card-description {
+    -fx-text-fill: #98a6bc;
+    -fx-font-size: 13px;
+}
+
+.question-tag {
+    -fx-background-color: #2a3050;
+    -fx-text-fill: #9db0cf;
+    -fx-background-radius: 10;
+    -fx-padding: 3 10;
+    -fx-font-size: 11px;
+}
+
+.question-meta {
+    -fx-text-fill: #8ea0bf;
+    -fx-font-size: 12px;
+}
+
+.question-badge {
+    -fx-background-radius: 8;
+    -fx-padding: 3 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.question-badge-easy {
+    -fx-background-color: rgba(45, 228, 200, 0.2);
+    -fx-text-fill: #35e9cb;
+}
+
+.question-badge-medium {
+    -fx-background-color: rgba(247, 183, 49, 0.2);
+    -fx-text-fill: #ffd066;
+}
+
+.question-badge-hard {
+    -fx-background-color: rgba(248, 81, 73, 0.2);
+    -fx-text-fill: #ff8a84;
+}
+
+.questions-open-button {
+    -fx-background-color: #242f4a;
+    -fx-border-color: #334a73;
+    -fx-text-fill: #dce6ff;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 5 12;
+}
+
+.questions-open-button:hover {
+    -fx-background-color: #2b3a5b;
+}
+
+.questions-pagination-wrap {
+    -fx-padding: 2 0 6 0;
+}
+
+.questions-page-button {
+    -fx-background-color: #1f2a40;
+    -fx-border-color: #2c3a56;
+    -fx-text-fill: #93a6c6;
+    -fx-font-size: 12px;
+    -fx-padding: 5 14;
+}
+
+.questions-page-number {
+    -fx-text-fill: #8ea0bf;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.questions-page-number-active {
+    -fx-text-fill: #2de4c8;
+}
